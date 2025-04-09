@@ -5,6 +5,6 @@
 <br>
 
 
-|||
+|Network Configuration||
 |-|-|
-|||
+|IPv4|172.16.1.18|
