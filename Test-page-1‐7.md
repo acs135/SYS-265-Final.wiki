@@ -32,3 +32,21 @@
 
 ![image](https://github.com/user-attachments/assets/5ff35b4f-b2db-4724-8f69-a7f832e9f8f9)
 
+
+# Test 4
+
+![image](https://github.com/user-attachments/assets/a80bfdb2-82fb-4ca3-9ecb-f69ced041e1a)
+
+Ansible playbook:
+
+# Test 5
+
+
+# Test 7
+
+![image](https://github.com/user-attachments/assets/7aabb9ed-2a31-4782-8cad-d2e3402f5142)
+
+![image](https://github.com/user-attachments/assets/f35ca804-4fa1-4c43-a84e-78dcf5abe405)
+
+Docker playbook:
+
