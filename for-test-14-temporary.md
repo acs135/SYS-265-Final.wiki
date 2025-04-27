@@ -15,7 +15,7 @@
 ****
 
  # win_domain_user playbook:
-
+---
 - name: Create a domain user
   hosts: **#whatever the domain controller is**
   tasks:
