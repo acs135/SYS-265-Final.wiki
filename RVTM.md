@@ -37,22 +37,34 @@
 ![image](https://github.com/user-attachments/assets/6af23c69-1c11-475f-85a1-cdf4949c8e46) 
 
 # Test 2
+### DHCP 1 Down
 
+![image](https://github.com/user-attachments/assets/2603984d-81ad-4b66-8e86-56f2239b1e2d)
+
+### DHCP 2 Down
+
+![image](https://github.com/user-attachments/assets/5ff35b4f-b2db-4724-8f69-a7f832e9f8f9)
 
 # Test 3
 
 
 # Test 4
+![image](https://github.com/user-attachments/assets/a80bfdb2-82fb-4ca3-9ecb-f69ced041e1a)
 
+Ansible playbook:
 
 # Test 5
-
+![image](https://github.com/user-attachments/assets/9c258733-a8cc-4dea-b709-54b28b9d73d1)
 
 # Test 6
 
 
 # Test 7
+![image](https://github.com/user-attachments/assets/7aabb9ed-2a31-4782-8cad-d2e3402f5142)
 
+![image](https://github.com/user-attachments/assets/f35ca804-4fa1-4c43-a84e-78dcf5abe405)
+
+Docker playbook:
 
 # Test 8
 
