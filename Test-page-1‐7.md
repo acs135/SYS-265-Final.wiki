@@ -41,6 +41,11 @@ Ansible playbook:
 
 # Test 5
 
+![image](https://github.com/user-attachments/assets/9c258733-a8cc-4dea-b709-54b28b9d73d1)
+
+# Test 6
+
+
 
 # Test 7
 
