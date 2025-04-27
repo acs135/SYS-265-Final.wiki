@@ -46,14 +46,6 @@ New-NetFirewallRule -DisplayName "WinRM HTTP" -Direction Inbound -LocalPort 5985
 Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "LocalAccountTokenFilterPolicy" -Value 1
 
 # Also on Windows side: HTTPS Listener (optional but supposedly recommended):
-# Create self-signed certificate
-$cert = New-SelfSignedCertificate -DnsName $env:COMPUTERNAME -CertStoreLocation Cert:\LocalMachine\My
-
-# Configure HTTPS listener
-# Create self-signed certificate
-$cert = New-SelfSignedCertificate -DnsName $env:COMPUTERNAME -CertStoreLocation Cert:\LocalMachine\My
-
-# Configure HTTPS listener
 ## Create self-signed certificate
 $cert = New-SelfSignedCertificate -DnsName $env:COMPUTERNAME -CertStoreLocation Cert:\LocalMachine\My
 
