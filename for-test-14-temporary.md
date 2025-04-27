@@ -14,26 +14,21 @@
 
 ****
 
-win_domain_user playbook:
+ # win_domain_user playbook:
 
----
-- name: Create a domain user in Active Directory
-  hosts: #whatever the ansible controller is
-  gather_facts: no
-
-  vars:
-    domain_username: "newuser"
-    domain_password: #doesnt matter specifically
-
+- name: Create a domain user
+  hosts: **#whatever the domain controller is**
   tasks:
-    - name: Create domain user
-      win_domain_user:
-        name: "{{ domain_username }}"
-        password: "{{ domain_password }}"
-        firstname: "New"
-        surname: "User"
-        user_principal_name: "{{ domain_username }}@yourdomain.local"
-        path: "CN=Users,DC=yourdomain,DC=local"
+    - name: Ensure user exists
+      community.windows.win_domain_user:
+        name: bob
+        password: "B0bP4ssw0rd"
+        upn: bob@domain.local
         state: present
+        firstname: Bob
+        surname: Smith
+        groups: Domain Admins  # Adds user to groups
+        attributes:
+          displayName: "Bob Smith"
 
 ****
