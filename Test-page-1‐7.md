@@ -37,7 +37,7 @@
 
 ![image](https://github.com/user-attachments/assets/a80bfdb2-82fb-4ca3-9ecb-f69ced041e1a)
 
-Ansible playbook:
+![image](https://github.com/user-attachments/assets/32d9f7fa-c2dc-4fff-8bd5-5ccb286206c7)
 
 # Test 5
 
@@ -45,6 +45,11 @@ Ansible playbook:
 
 # Test 6
 
+![image](https://github.com/user-attachments/assets/717bedea-1348-4c91-af4b-73d583bd22f9)
+
+![image](https://github.com/user-attachments/assets/dee1100a-f732-4ae1-bca7-b6371f11f820)
+
+![image](https://github.com/user-attachments/assets/f0e8c2a5-b74f-465f-a9f3-d6f52027da25)
 
 
 # Test 7
@@ -53,5 +58,6 @@ Ansible playbook:
 
 ![image](https://github.com/user-attachments/assets/f35ca804-4fa1-4c43-a84e-78dcf5abe405)
 
-Docker playbook:
+![image](https://github.com/user-attachments/assets/d2b736e7-b2dd-4fdc-bafc-98bc7793cbe7)
+
 
