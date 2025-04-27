@@ -10,6 +10,9 @@
 - Admin Rights on windows machines (already have I assume)
 
 ****
+- ansible.windows.win_user manages **only** regular users. **Not domain users**
+
+****
 
 win_domain_user playbook:
 
