@@ -32,3 +32,16 @@
           displayName: "Bob Smith"
 
 ****
+Step by Step:
+
+# Basic WinRM setup on the Windows side:
+
+## Enable WinRM service and configure HTTP listener
+Enable-PSRemoting -Force
+
+## Open firewall port 5985 (HTTP) or 5986 (HTTPS)
+New-NetFirewallRule -DisplayName "WinRM HTTP" -Direction Inbound -LocalPort 5985 -Protocol TCP -Action Allow
+
+## Allow local account token filtering (critical for authentication)
+Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System" -Name "LocalAccountTokenFilterPolicy" -Value 1
+
