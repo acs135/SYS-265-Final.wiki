@@ -24,4 +24,11 @@
 
 # Test 2
 
-### 
+### DHCP 1 Down
+
+![image](https://github.com/user-attachments/assets/2603984d-81ad-4b66-8e86-56f2239b1e2d)
+
+### DHCP 2 Down
+
+![image](https://github.com/user-attachments/assets/5ff35b4f-b2db-4724-8f69-a7f832e9f8f9)
+
