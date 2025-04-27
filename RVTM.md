@@ -17,8 +17,24 @@
 | 14           | Use Ansible to add a new Windows domain user.                                                                                                                                                                                                          | [14](#test-14) |
 
 # Test 1
+![image](https://github.com/user-attachments/assets/a2bc7c17-c15e-4e2b-87ba-52a4ec8b58e2)
 
-hi 
+![image](https://github.com/user-attachments/assets/04332b85-794f-4a3e-8b0b-57a10af05613)
+
+![image](https://github.com/user-attachments/assets/92d80e17-bafd-4080-aff4-57e24308790c)
+
+![image](https://github.com/user-attachments/assets/0fc78bf3-17c1-4f9a-ab7d-437a24215dc5)
+
+
+### DC 2 Down
+
+![image](https://github.com/user-attachments/assets/760ea5fe-5962-4d21-88af-60d069d65860)
+
+![image](https://github.com/user-attachments/assets/e13199f4-3324-45b0-b85d-d634d3856ee0)
+
+![image](https://github.com/user-attachments/assets/0289343a-032a-4cbf-9754-02b1c754eca0)
+
+![image](https://github.com/user-attachments/assets/6af23c69-1c11-475f-85a1-cdf4949c8e46) 
 
 # Test 2
 
