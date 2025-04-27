@@ -61,6 +61,7 @@
 # Test 6
 ![image](https://github.com/user-attachments/assets/717bedea-1348-4c91-af4b-73d583bd22f9)
 
+## Cat /etc/sudoers:  
 ![image](https://github.com/user-attachments/assets/dee1100a-f732-4ae1-bca7-b6371f11f820)
 
 ![image](https://github.com/user-attachments/assets/f0e8c2a5-b74f-465f-a9f3-d6f52027da25)
