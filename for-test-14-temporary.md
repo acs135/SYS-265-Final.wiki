@@ -63,3 +63,5 @@ ansible-galaxy collection install microsoft.ad
 
 # Run playbook
 ansible-playbook -i inventory.yml "create_user playbook" --ask-vault-pass
+
+you only need the "-ask-vault-pass" if you have secrets that need unlocking (encrypted content)
